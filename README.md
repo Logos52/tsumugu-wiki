@@ -4,7 +4,7 @@ A Quartz v4 fork that publishes Traditional Chinese learning material to GitHub 
 
 ## Status
 
-Parked, not dead. The last content commit landed on June 11, 2026; newer commits only maintain dependencies, tests and CI checks. Traditional Chinese stays on the surface everywhere, while Simplified forms are stored hidden and never shown to readers.
+Parked. The last content commit landed on June 11, 2026. Newer commits maintain dependencies, tests and CI checks. Readers see Traditional Chinese everywhere. Simplified forms are stored hidden and never shown to readers.
 
 ## What lives here
 
@@ -27,7 +27,7 @@ Parked, not dead. The last content commit landed on June 11, 2026; newer commits
 
 ## Build, check and deploy
 
-Requires Node.js 22 or newer and npm 10.9.2 or newer (see `package.json`). When parked, `node_modules` is removed; reinstall from the lockfile before building.
+Requires Node.js 22 or newer and npm 10.9.2 or newer, as listed in `package.json`. When parked, `node_modules` is removed. Reinstall from the lockfile before building.
 
 ```bash
 npm ci
@@ -55,6 +55,6 @@ scripts/     helper scripts for publishing and demo rendering
 
 ## Licences and rights
 
-Upstream Quartz code is under the MIT License (jackyzha0; see [LICENSE.txt](LICENSE.txt) and [quartz.jzhao.xyz](https://quartz.jzhao.xyz)). This is a fork, not the upstream repository.
+Upstream Quartz code by jackyzha0 is under the MIT License. See [LICENSE.txt](LICENSE.txt) and [quartz.jzhao.xyz](https://quartz.jzhao.xyz). This is a fork, not the upstream repository.
 
 Own content in this repository is all rights reserved, with no content licence chosen. Own-content paths are listed in [CONTENT-RIGHTS.md](CONTENT-RIGHTS.md). A paid version may follow, and nothing here blocks it.
